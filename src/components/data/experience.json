@@ -1,0 +1,28 @@
+[
+  {
+    "id": 2,
+    "role": "Software Developer",
+    "organisation": "DKAP",
+    "startDate": "Jan, 2025",
+    "endDate": "Present",
+    "location": "Pune, India",
+    "experiences": [
+      "Building full-stack web and mobile applications",
+      "Delivering responsive, scalable, and user-friendly solutions"
+    ],
+    "imageSrc": "company/DKAP.png"
+  },
+  {
+    "id": 1,
+    "role": "Freelance Web Developer",
+    "organisation": "Freelancing",
+    "startDate": "Jun, 2024",
+    "endDate": "Dec, 2024",
+    "location": "Remote",
+    "experiences": [
+      "Developed dynamic and responsive web applications for clients",
+      "Provided end-to-end solutions using React, Node.js, and MySQL"
+    ],
+    "imageSrc": "company/Freelancer.png"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "key": 1,
+    "title": "ShreeGajananSeva",
+    "imageSrc": "project/temple.png",
+    "description": "Complete design in MERN Stack",
+    "source": "https://github.com/kirankhakare?tab=repositories"
+  },
+  {
+    "key": 2,
+    "title": "Construction Management Site",
+    "imageSrc": "project/construction.png",
+    "description": "Complete design in MERN Stack",
+    "source": "https://github.com/kirankhakare/Management_Project"
+  },
+  {
+    "key": 3,
+    "title": "React Native Chart App",
+    "imageSrc": "project/ReactNative.png",
+    "description": "Complete design in React Native",
+    "source": "https://github.com/kirankhakare/React_Native_LineChart"
+  },
+  {
+    "key": 4,
+    "title": "Node js Learning",
+    "imageSrc": "project/nodejs.png",
+    "description": "Complete Learning Node js Repository",
+    "source": "https://github.com/kirankhakare/My_Node_Work"
+  },
+  {
+    "key": 5,
+    "title": "Angular 18 Learning Repository",
+    "imageSrc": "project/Angular.png",
+    "description": "Angular 18 Complete Learning Repository",
+    "source": "https://github.com/kirankhakare/Angular18_Learning-"
+  },
+   {
+    "key": 5,
+    "title": "Machine Learning Model For Increasing Product Sale",
+    "imageSrc": "project/project1.png",
+    "description": "Project Domain Machine Learning",
+    "demo": "https://khakare-project.onrender.com/",
+    "source": "https://github.com/kirankhakare/Machine-Learning-Model-Data-Analysis"
+  }
+  
+]
